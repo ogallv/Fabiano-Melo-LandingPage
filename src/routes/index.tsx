@@ -3,7 +3,7 @@ import { ClientOnly } from "@tanstack/react-router";
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Scale, Gavel, Lock, ShieldCheck, FileText, Siren } from "lucide-react";
 
-import photo from "../assets/fabiano_melo.png.asset.json";
+import photo from "../assets/IMG_0293.png";
 
 const Scales3D = lazy(() => import("../components/Scales3D"));
 
